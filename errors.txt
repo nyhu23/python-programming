@@ -1,0 +1,16 @@
+Line 1: flight_id,origin,destination,departure_datetime,arrival_datetime,price → flight_id too long (max 8 characters), invalid origin code (must be 3 uppercase letters), invalid destination code (must be 3 uppercase letters), invalid departure datetime format (expected YYYY-MM-DD HH:MM), invalid arrival datetime format (expected YYYY-MM-DD HH:MM), invalid price format
+Line 2: # European Flights → comment line ignored
+Line 11: # Invalid European Flights → comment line ignored
+Line 12: SK404,OSL,RIX,2025-11-15 14:00,2025-11-15 12:00,120.00 → arrival must be after departure
+Line 14: KL1999,AMS,,2025-11-14 09:00,2025-11-14 11:15,180.00 → missing destination
+Line 15: AY503,HEL,RIX,2025-11-15 13:20,2025-11-15 14:15,-10.00 → price must be positive
+Line 16: LH999999999,FRA,LAX,2025-11-13 09:30,2025-11-13 18:10,700.00 → flight_id too long (max 8 characters)
+Line 17: flight_id,origin,destination,departure_datetime,arrival_datetime,price → flight_id too long (max 8 characters), invalid origin code (must be 3 uppercase letters), invalid destination code (must be 3 uppercase letters), invalid departure datetime format (expected YYYY-MM-DD HH:MM), invalid arrival datetime format (expected YYYY-MM-DD HH:MM), invalid price format
+Line 18: # International Flights → comment line ignored
+Line 27: # Invalid International Flights → comment line ignored
+Line 28: BADLINE,NO_DATE,NO_TIME → expected 6 fields, got 3
+Line 29: BA_BAD,RIX,LON,2025-11-15 11:00,INVALID_DATE,250.00 → flight_id contains invalid characters, invalid arrival datetime format (expected YYYY-MM-DD HH:MM)
+Line 30: QR1,DOH,SYD,INVALID_DATETIME,2025-11-17 23:30,980.00 → invalid departure datetime format (expected YYYY-MM-DD HH:MM)
+Line 31: SN2902,BRU,LHR,2025-13-40 10:00,2025-13-40 12:00,99.99 → invalid departure datetime format (expected YYYY-MM-DD HH:MM), invalid arrival datetime format (expected YYYY-MM-DD HH:MM)
+Line 32: SHORT,X,YY,2025-11-19 08:00,2025-11-19 10:00,150.00 → invalid origin code (must be 3 uppercase letters), invalid destination code (must be 3 uppercase letters)
+Line 33: PRICE999,ICN,SFO,2025-11-21 11:30,2025-11-21 06:00,-200.00 → arrival must be after departure, price must be positive
