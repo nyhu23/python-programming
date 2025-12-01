@@ -1,0 +1,21 @@
+[
+  {
+    "origin": "LHR",
+    "destination": "JFK"
+  },
+  {
+    "price": 200.00,
+    "origin": "FRA"
+  },
+  {
+    "departure_datetime": "2025-11-14 00:00",
+    "arrival_datetime": "2025-11-14 23:59"
+  },
+  {
+    "flight_id": "BA2490"
+  },
+  {
+    "origin": "RIX",
+    "price": 100.00
+  }
+]

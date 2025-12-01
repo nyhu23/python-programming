@@ -1,0 +1,89 @@
+[
+  {
+    "query": {
+      "origin": "LHR",
+      "destination": "JFK"
+    },
+    "matches": [
+      {
+        "flight_id": "BA2490",
+        "origin": "LHR",
+        "destination": "JFK",
+        "departure_datetime": "2025-11-14 10:30",
+        "arrival_datetime": "2025-11-14 13:05",
+        "price": 489.99
+      }
+    ]
+  },
+  {
+    "query": {
+      "price": 200.0,
+      "origin": "FRA"
+    },
+    "matches": [
+      {
+        "flight_id": "LH172",
+        "origin": "FRA",
+        "destination": "RIX",
+        "departure_datetime": "2025-11-12 07:15",
+        "arrival_datetime": "2025-11-12 10:30",
+        "price": 159.5
+      }
+    ]
+  },
+  {
+    "query": {
+      "departure_datetime": "2025-11-14 00:00",
+      "arrival_datetime": "2025-11-14 23:59"
+    },
+    "matches": [
+      {
+        "flight_id": "BA2490",
+        "origin": "LHR",
+        "destination": "JFK",
+        "departure_datetime": "2025-11-14 10:30",
+        "arrival_datetime": "2025-11-14 13:05",
+        "price": 489.99
+      },
+      {
+        "flight_id": "BT102",
+        "origin": "RIX",
+        "destination": "HEL",
+        "departure_datetime": "2025-11-14 09:40",
+        "arrival_datetime": "2025-11-14 10:25",
+        "price": 120.0
+      }
+    ]
+  },
+  {
+    "query": {
+      "flight_id": "BA2490"
+    },
+    "matches": [
+      {
+        "flight_id": "BA2490",
+        "origin": "LHR",
+        "destination": "JFK",
+        "departure_datetime": "2025-11-14 10:30",
+        "arrival_datetime": "2025-11-14 13:05",
+        "price": 489.99
+      }
+    ]
+  },
+  {
+    "query": {
+      "origin": "RIX",
+      "price": 100.0
+    },
+    "matches": [
+      {
+        "flight_id": "FR1234",
+        "origin": "RIX",
+        "destination": "OSL",
+        "departure_datetime": "2025-11-15 08:00",
+        "arrival_datetime": "2025-11-15 08:55",
+        "price": 99.99
+      }
+    ]
+  }
+]
